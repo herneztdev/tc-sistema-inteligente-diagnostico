@@ -47,4 +47,4 @@ Ver `resultados/integracion_metricas.csv` y `resultados/calibracion_umbrales_oof
 
 ## Declaración de uso de herramientas de IA
 
-[Completar por el estudiante: indicar qué herramientas se usaron, para qué (depuración, redacción) y qué partes fueron revisadas y comprendidas por el autor.]
+{Se utilizo Google Gemini AI,para el analisis del documento,identificacion de la problematica,y toda la parte teorica,luego con Claude se realizo la generacion del codigo y finalmente el informe}
